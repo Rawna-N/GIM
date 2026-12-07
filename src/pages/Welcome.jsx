@@ -32,7 +32,7 @@ export default function Welcome() {
         <HeroCourt />
         <div className="hero-fade" aria-hidden="true" />
         <div className="hero-text">
-          <span className="hero-kicker"><Sparkles size={15} aria-hidden="true" />{t('welcome.heroKicker')}</span>
+  
           <h1 className="hero-title">{t('welcome.heroTitle')}</h1>
           <p className="hero-sub">{t('welcome.heroSub')}</p>
         </div>
