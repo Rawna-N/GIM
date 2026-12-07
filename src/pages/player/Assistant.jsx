@@ -219,14 +219,8 @@ export default function Assistant() {
           ? <button className="icon-btn" onClick={() => setMessages([])} aria-label={t('assistant.newChat')} title={t('assistant.newChat')}><RotateCcw size={18} /></button>
           : null}
       />
-      <div className="ai-mode">
-        {claudeReady === null ? null : claudeReady ? (
-          <span className="badge badge-purple" data-testid="ai-mode"><Sparkles size={12} aria-hidden="true" />{t('assistant.modeClaude')}</span>
-        ) : (
-          <span className="badge badge-neutral" data-testid="ai-mode" title={t('assistant.modeOfflineHint')}><WifiOff size={12} aria-hidden="true" />{t('assistant.modeOffline')}</span>
-        )}
-        {claudeReady === false && <span className="tiny muted">{t('assistant.modeOfflineHint')}</span>}
-      </div>
+      
+      
 
       <div className="ai-thread" aria-live="polite">
         <div className="ai-msg bot">
