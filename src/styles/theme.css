@@ -1,0 +1,149 @@
+/* ============================================================
+   GIM design tokens — every component reads from these variables.
+   Light theme is the default; dark theme overrides on [data-theme="dark"].
+   ============================================================ */
+@font-face {
+  font-family: 'Etna';
+  src: url('/assets/fonts/etna.otf') format('opentype');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Brand */
+  --purple: #8b5cf6;
+  --purple-strong: #7c3aed;
+  --purple-soft: #ede5ff;
+  --purple-ink: #5b33c9;
+  --lime: #c7f36b;
+  --lime-ink: #2f3a0b;
+
+  /* Surfaces & text */
+  --bg: #faf9fc;
+  --surface: #ffffff;
+  --surface-2: #f4f1fa;
+  --surface-3: #ece7f6;
+  --text: #252333;
+  --text-2: #858293;
+  --text-3: #a9a6b6;
+  --border: #ece9f3;
+  --border-strong: #dcd7e8;
+  --on-primary: #ffffff;
+
+  /* Status */
+  --success: #16a34a;
+  --success-soft: #e3f7e9;
+  --warning: #b45309;
+  --warning-soft: #fdf0dc;
+  --danger: #dc2626;
+  --danger-soft: #fde7e7;
+  --info: #2563eb;
+  --info-soft: #e5edfd;
+
+  /* Effects */
+  --shadow-sm: 0 1px 2px rgba(37, 35, 51, 0.05), 0 1px 3px rgba(37, 35, 51, 0.04);
+  --shadow-md: 0 6px 20px rgba(76, 54, 140, 0.08), 0 2px 6px rgba(37, 35, 51, 0.04);
+  --shadow-lg: 0 18px 40px rgba(76, 54, 140, 0.16);
+  --overlay: rgba(23, 21, 33, 0.45);
+  --img-scrim: linear-gradient(180deg, rgba(23, 21, 33, 0) 40%, rgba(23, 21, 33, 0.65) 100%);
+
+  /* Desktop stage around the phone */
+  --stage-bg: #ebe8f0;
+  --stage-dot: rgba(139, 92, 246, 0.10);
+  --frame: #1b1a22;
+  --frame-edge: #3a3846;
+
+  /* Radii & spacing */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+  --pad: 20px;
+
+  /* Typography */
+  --font-latin: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-arabic: 'Tajawal', 'DM Sans', system-ui, sans-serif;
+  --font-brand: 'Etna', 'DM Sans', sans-serif;
+  --font-body: var(--font-latin);
+  --font-display: var(--font-brand);
+  --font-num: 'DM Sans', system-ui, sans-serif;
+
+  /* Welcome hero illustration */
+  --hero-sky-1: #e9e2ff;
+  --hero-sky-2: #dfe6ff;
+  --hero-floor-1: #7ea4f4;
+  --hero-floor-2: #4f7fe6;
+  --hero-bush-1: #e4f5a0;
+  --hero-bush-2: #b5d957;
+  --hero-glass: #ffffff;
+  --hero-frame: #b9a6f2;
+  --hero-net: #8b78c9;
+  --hero-line: #ffffff;
+  --hero-ball: #c7f36b;
+  --hero-card: #efe9ff;
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --purple: #a78bfa;
+  --purple-strong: #8b5cf6;
+  --purple-soft: #4c3b70;
+  --purple-ink: #d9ccff;
+  --lime: #c7f36b;
+  --lime-ink: #1f2607;
+
+  --bg: #171521;
+  --surface: #242131;
+  --surface-2: #302b40;
+  --surface-3: #3a3450;
+  --text: #f8f7fc;
+  --text-2: #b8b3c7;
+  --text-3: #8d879f;
+  --border: #3b354a;
+  --border-strong: #4a4360;
+  --on-primary: #171521;
+
+  --success: #4ade80;
+  --success-soft: rgba(74, 222, 128, 0.14);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --info: #93b4ff;
+  --info-soft: rgba(147, 180, 255, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.45);
+  --overlay: rgba(8, 7, 12, 0.6);
+
+  --stage-bg: #0f0e15;
+  --stage-dot: rgba(167, 139, 250, 0.08);
+  --frame: #050408;
+  --frame-edge: #2c2938;
+
+  --hero-sky-1: #3a2f5c;
+  --hero-sky-2: #2b2747;
+  --hero-floor-1: #4a5fb0;
+  --hero-floor-2: #33448a;
+  --hero-bush-1: #b8d86a;
+  --hero-bush-2: #6f9030;
+  --hero-glass: #c9bbff;
+  --hero-frame: #7d68c4;
+  --hero-net: #a996ee;
+  --hero-line: #e6e0ff;
+  --hero-ball: #c7f36b;
+  --hero-card: #2b2640;
+
+  color-scheme: dark;
+}
+
+/* Arabic: Tajawal for all text, Etna kept only for the Latin GIM logo. */
+:root[lang='ar'] {
+  --font-body: var(--font-arabic);
+  --font-display: var(--font-arabic);
+}

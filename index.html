@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#8B5CF6" />
+    <meta name="description" content="GIM – Girls in Motion. Discover and book women's sports activities in Jeddah." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="preload" href="/assets/fonts/etna.otf" as="font" type="font/otf" crossorigin />
+    <title>GIM – Girls in Motion</title>
+    <script>
+      // Apply saved language & theme before first paint (avoids a flash).
+      (function () {
+        try {
+          var lang = localStorage.getItem('gim:lang') || 'ar';
+          var theme = localStorage.getItem('gim:theme');
+          if (!theme) theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          var root = document.documentElement;
+          root.lang = lang;
+          root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+          root.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
